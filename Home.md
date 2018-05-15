@@ -60,9 +60,7 @@ You can clone the repo, build and flash the firmware to the ATMEGA chip. For hav
 ## [ATMEGA 32 Version - Work in Progress](https://github.com/gtgs/gt-jtx/tree/master/gt-jtx-m32i) 
 m32 is a slightly advanced version with support upto 8 analog and 8 digital channel + trims on analog channels.
 
-As of now the microcontroller (ATMEGA 32) generates a PPM stream based on the inputs it receives from the pots. This input can be fed to your choice of radio module or to the trainer port of your Tx. m32 uses a separate unit for configuration and management of the joystick The separate program is Artrix and is available here (coming soon)
-
-
+As of now the microcontroller (ATMEGA 32) generates a PPM stream based on the inputs it receives from the pots. This input can be fed to your choice of radio module or to the trainer port of your Tx. m32 uses a separate unit for configuration and management of the joystick.
 
 
 # Disclaimer
