@@ -16,7 +16,7 @@ Everything on the menu system and other items are shown on a LCD display mounted
 You can clone the repo, build and flash the firmware to the ATMEGA chip. For having this setup, you'll need:
 
 * A 3D joystick such as thrustmaster
-* A Breakout board to fit the joystick: The brains of the joystick are on the same circuit board as the trim switches. We will need to rip out the brain and create our own board using the same micro push switches. Hardware Schematic Board Layout. Right Click > Save Link as... (This breakout board depends on the joystick used so if you plan to use a different joystick, this download might be of little use.
+* A Breakout board to fit the joystick: The brains of the joystick are on the same circuit board as the trim switches. We will need to rip out the brain and create our own board using the same micro push switches.
 * The gt-jtx board fabricated. This is simple if you know PCB etching, if not, its fun learning. Checkout the hardware section for schematics and pcb layout
 * An ATMEGA 8,
 * An LED,
