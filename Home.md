@@ -18,16 +18,16 @@ You can clone the repo, build and flash the firmware to the ATMEGA chip. For hav
 A 3D joystick
 A Breakout board to fit the joystick: The brains of the joystick are on the same circuit board as the trim switches. We will need to rip out the brain and create our own board using the same micro push switches. Hardware Schematic Board Layout. Right Click > Save Link as... (This breakout board depends on the joystick used so if you plan to use a different joystick, this download might be of little use.
 The gt-jtx board fabricated. This is simple if you know PCB etching, if not, its fun learning. Checkout the hardware section for schematics and pcb layout
-An ATMEGA 8,
-An LED,
-A 10K resistor,
-A 10K variable POT,
-A 16x2 LCD screen,
-Berg strips, one M/F pair is enough,
-Loads of wires for routing
-A USBASP Atmel programmer. If you have one, good; If not you can send over your chip, I will have it flashed. Usbasp
-A radio module. I use Fr-Sky (bought from hobbyking) but you can use any as long as it has PPM input. Get one here
-m8 version programmed on the ATMEGA 8
+* An ATMEGA 8,
+* An LED,
+* A 10K resistor,
+* A 10K variable POT,
+* A 16x2 LCD screen,
+* Berg strips, one M/F pair is enough,
+* Loads of wires for routing
+* A USBASP Atmel programmer. If you have one, good; If not you can send over your chip, I will have it flashed. Usbasp
+* A radio module. I use Fr-Sky (bought from hobbyking) but you can use any as long as it has PPM input. Get one here
+* m8 version programmed on the ATMEGA 8
 
 ## ATMEGA 32 Version
 m32 is a slightly advanced version with support upto 8 analog and 8 digital channel + trims on analog channels.
