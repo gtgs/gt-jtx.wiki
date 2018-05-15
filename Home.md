@@ -37,5 +37,31 @@ As of now the microcontroller (ATMEGA 32) generates a PPM stream based on the in
 ## Arduino 2560 Version - V1.2 available
 The Arduino 2560 version is a quick build version based on NextSteps RC DIY 2560 design with OpenTx as the firmware. This is not a from the ground-up design, only a hardware motherboard has been added to the original DIY 2560 design for quickly building a super radio on a budget!
 
+You will need:
+
+* Arduino Mega x 1
+* 2560 Conversion Shield x 1
+* Additional Boards x 1
+* 3d joystick x 1
+* Rotary Encoders x 2
+* 5 way navigation switch x 3
+* Linear flat Potentiometer (5k) x 1
+* Female Audio Jack (307-5 type) x 1
+* Push switch On/Off (DPDT) x 1
+* Linear Potentiometers x 4
+* Linear Potentiometers caps x 5
+* Berg Strips (40 pin) x 10
+* JST Connectors 3 pin x 4
+* JST Connectors 8 pin x 8
+* Frsky DIY kit x 1
+* LCD ST7920 x 1
+* Toggle Switches (SPDT) x 5
+* Toggle Switches (SPTT) x 1
+* JST-XH connector set for battery x 1
+* Casement for radio x 1
+* Socket Head M3 x 8 x 6
+* Screws M3 x 10  x 6
+
+
 # Disclaimer
 All you do to your electronics, your models, your stuff, your money or yourself is at your risk. I am relinquished of any responsibilities.
